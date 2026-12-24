@@ -1,6 +1,6 @@
 # AI email assistant
 
-[n8n portfolio](https://github.com/kertomaj) · Technical case study · 13 nodes
+[n8n portfolio](https://github.com/kertomaj) · 13 nodes
 
 A busy inbox mixes urgent requests with routine questions. The workflow assigns priority, records sentiment and prepares the next action in Gmail.
 
